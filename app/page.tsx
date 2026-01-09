@@ -155,7 +155,7 @@ export default function Home() {
 
               {/* WhatsApp */}
               <a
-                href="https://wa.me/2348146219905"
+                href="https://wa.me/+447350156319"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:scale-125 hover:text-green-500 transition-transform"
